@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap');
+@import "tailwindcss";
+
+body{
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+h1, h2, h3, h4{
+  font-family: 'Orbitron', sans-serif;
+}
+
+@keyframe float{
+  e%, 100%{
+    transform: translateY(0px);
+  }
+}
+
+.floating{
+  animation: float 6s ease-in-out infinite;
+}
+
+
+.font-orbitron{
+  font-family: 'Orbitron';
+}
